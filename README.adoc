@@ -46,7 +46,7 @@ include::complete/settings.gradle[]
 Optionally, you can include an empty `build.gradle` (to help IDEs identify the root directory).
 
 
-=== Create the Directory Structure
+Create the Directory Structure
 
 In the directory that you want to be your root directory, create the following
 subdirectory structure (for example, with `mkdir say-hello user` on *nix systems):
@@ -220,7 +220,7 @@ In `WebClientConfig.java`, we pass a custom configuration for the LoadBalancer b
 ====
 [source,java]
 ----
-@LoadBalancerClient(name = "say-hello", configuration = SayHelloConfiguration.class)
+//@LoadBalancerClient(name = "say-hello", configuration = SayHelloConfiguration.class)
 ----
 ====
 

@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.reactive.function.client.WebClient;
 
 /**
- * @author Olga Maciaszek-Sharma
+ * Балансировщик в этом проекте
  */
 @SpringBootApplication
 @RestController
@@ -31,7 +31,7 @@ public class UserApplication {
 	}
 
 	@RequestMapping("/hi")
-	public Mono<String> hi(@RequestParam(value = "name", defaultValue = "Mary") String name) {
+	public Mono<String> hi(@RequestParam(value = "name", defaultValue = "Nikitin") String name) {
 		return loadBalancedWebClientBuilder.build().get().uri("http://say-hello/greeting")
 				.retrieve().bodyToMono(String.class)
 				.map(greeting -> String.format("%s, %s!", greeting, name));
